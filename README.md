@@ -1,6 +1,6 @@
 # Hindu festival calendar: dates and stories
 
-Open data behind a free, ad-free festival app for iOS and Android. Corrections are welcome.
+Open data behind a free festival app for iOS and Android. Corrections are welcome.
 
 | Folder | What is in it |
 | --- | --- |
