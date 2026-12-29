@@ -1,0 +1,21 @@
+{
+  "id": "makar_sankranti",
+  "also_known_as": [
+    "Pongal",
+    "Uttarayan",
+    "Magh Bihu"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Makar Sankranti",
+    "summary": "The Sun turns north and the harvest comes in.",
+    "story": "Makar Sankranti marks the day the Sun enters Makara, the sidereal sign of Capricorn. It is one of the few Hindu festivals that follow the Sun and not the Moon, so it stays close to the middle of January. In the Mahabharata, Bhishma lies wounded on a bed of arrows and waits for the Sun's northward journey before he lets go of life. The day still stands for that turn towards light.",
+    "customs": "Kites fill the sky in Gujarat. Families share sweets of sesame and jaggery, and in Tamil Nadu the new rice boils over in the Pongal pot."
+  },
+  "hi": {
+    "name": "मकर संक्रांति",
+    "summary": "सूर्य उत्तर की ओर बढ़ता है और नई फ़सल घर आती है।",
+    "story": "मकर संक्रांति के दिन सूर्य मकर राशि में प्रवेश करता है। यह उन थोड़े-से हिंदू त्योहारों में है जो चंद्रमा नहीं, सूर्य के अनुसार मनाए जाते हैं, इसलिए यह हर साल मध्य जनवरी के आसपास आता है। महाभारत में बाणों की शय्या पर लेटे भीष्म प्राण त्यागने के लिए सूर्य के उत्तरायण होने की प्रतीक्षा करते हैं। यह दिन आज भी प्रकाश की ओर मुड़ने का प्रतीक है।",
+    "customs": "गुजरात में आसमान पतंगों से भर जाता है। लोग तिल और गुड़ की मिठाइयाँ बाँटते हैं, और तमिलनाडु में नए चावल का पोंगल पकता है।"
+  }
+}

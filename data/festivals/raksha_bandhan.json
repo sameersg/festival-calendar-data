@@ -1,0 +1,19 @@
+{
+  "id": "raksha_bandhan",
+  "also_known_as": [
+    "Rakhi"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Raksha Bandhan",
+    "summary": "A thread that means: I am there for you.",
+    "story": "When Krishna cut his finger, Draupadi tore a strip from her sari and bound the wound. He promised to protect her, and kept his word when she was humiliated at the court of the Kauravas. This popular story explains the meaning of the rakhi. An older one tells how Indrani tied a protective thread around Indra's wrist before a battle. The bond of protection was never only between brothers and sisters.",
+    "customs": "Sisters tie a rakhi on their brothers' wrists, and there are sweets and presents. Many send a rakhi by post across the world."
+  },
+  "hi": {
+    "name": "रक्षाबंधन",
+    "summary": "एक धागा जो कहता है: मैं तुम्हारे साथ हूँ।",
+    "story": "जब कृष्ण की उँगली कट गई, तब द्रौपदी ने अपनी साड़ी का टुकड़ा फाड़कर घाव पर बाँध दिया। कृष्ण ने उनकी रक्षा का वचन दिया और कौरवों की सभा में उसे निभाया। यह लोकप्रिय कथा राखी का अर्थ समझाती है। एक पुरानी कथा में इंद्राणी युद्ध से पहले इंद्र की कलाई पर रक्षा सूत्र बाँधती हैं। रक्षा का यह बंधन केवल भाई-बहन तक सीमित नहीं रहा।",
+    "customs": "बहनें भाइयों की कलाई पर राखी बाँधती हैं, मिठाई और उपहार दिए जाते हैं। बहुत से लोग दूर देशों में डाक से राखी भेजते हैं।"
+  }
+}

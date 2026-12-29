@@ -1,0 +1,77 @@
+id,name,country,lat,lon,tz
+delhi,New Delhi,IN,28.6139,77.2090,Asia/Kolkata
+mumbai,Mumbai,IN,19.0760,72.8777,Asia/Kolkata
+bengaluru,Bengaluru,IN,12.9716,77.5946,Asia/Kolkata
+kolkata,Kolkata,IN,22.5726,88.3639,Asia/Kolkata
+chennai,Chennai,IN,13.0827,80.2707,Asia/Kolkata
+hyderabad,Hyderabad,IN,17.3850,78.4867,Asia/Kolkata
+ahmedabad,Ahmedabad,IN,23.0225,72.5714,Asia/Kolkata
+pune,Pune,IN,18.5204,73.8567,Asia/Kolkata
+jaipur,Jaipur,IN,26.9124,75.7873,Asia/Kolkata
+lucknow,Lucknow,IN,26.8467,80.9462,Asia/Kolkata
+varanasi,Varanasi,IN,25.3176,82.9739,Asia/Kolkata
+patna,Patna,IN,25.5941,85.1376,Asia/Kolkata
+indore,Indore,IN,22.7196,75.8577,Asia/Kolkata
+bhopal,Bhopal,IN,23.2599,77.4126,Asia/Kolkata
+nagpur,Nagpur,IN,21.1458,79.0882,Asia/Kolkata
+chandigarh,Chandigarh,IN,30.7333,76.7794,Asia/Kolkata
+bhubaneswar,Bhubaneswar,IN,20.2961,85.8245,Asia/Kolkata
+guwahati,Guwahati,IN,26.1445,91.7362,Asia/Kolkata
+kochi,Kochi,IN,9.9312,76.2673,Asia/Kolkata
+kathmandu,Kathmandu,NP,27.7172,85.3240,Asia/Kathmandu
+colombo,Colombo,LK,6.9271,79.8612,Asia/Colombo
+dhaka,Dhaka,BD,23.8103,90.4125,Asia/Dhaka
+dubai,Dubai,AE,25.2048,55.2708,Asia/Dubai
+abudhabi,Abu Dhabi,AE,24.4539,54.3773,Asia/Dubai
+doha,Doha,QA,25.2854,51.5310,Asia/Qatar
+muscat,Muscat,OM,23.5880,58.3829,Asia/Muscat
+manama,Manama,BH,26.2285,50.5860,Asia/Bahrain
+kuwait,Kuwait City,KW,29.3759,47.9774,Asia/Kuwait
+riyadh,Riyadh,SA,24.7136,46.6753,Asia/Riyadh
+singapore,Singapore,SG,1.3521,103.8198,Asia/Singapore
+kualalumpur,Kuala Lumpur,MY,3.1390,101.6869,Asia/Kuala_Lumpur
+denpasar,Denpasar,ID,-8.6705,115.2126,Asia/Makassar
+bangkok,Bangkok,TH,13.7563,100.5018,Asia/Bangkok
+hongkong,Hong Kong,HK,22.3193,114.1694,Asia/Hong_Kong
+tokyo,Tokyo,JP,35.6762,139.6503,Asia/Tokyo
+sydney,Sydney,AU,-33.8688,151.2093,Australia/Sydney
+melbourne,Melbourne,AU,-37.8136,144.9631,Australia/Melbourne
+brisbane,Brisbane,AU,-27.4698,153.0251,Australia/Brisbane
+perth,Perth,AU,-31.9505,115.8605,Australia/Perth
+auckland,Auckland,NZ,-36.8485,174.7633,Pacific/Auckland
+suva,Suva,FJ,-18.1248,178.4501,Pacific/Fiji
+portlouis,Port Louis,MU,-20.1609,57.5012,Indian/Mauritius
+durban,Durban,ZA,-29.8587,31.0218,Africa/Johannesburg
+johannesburg,Johannesburg,ZA,-26.2041,28.0473,Africa/Johannesburg
+nairobi,Nairobi,KE,-1.2921,36.8219,Africa/Nairobi
+daressalaam,Dar es Salaam,TZ,-6.7924,39.2083,Africa/Dar_es_Salaam
+london,London,GB,51.5074,-0.1278,Europe/London
+leicester,Leicester,GB,52.6369,-1.1398,Europe/London
+birmingham,Birmingham,GB,52.4862,-1.8904,Europe/London
+dublin,Dublin,IE,53.3498,-6.2603,Europe/Dublin
+frankfurt,Frankfurt,DE,50.1109,8.6821,Europe/Berlin
+berlin,Berlin,DE,52.5200,13.4050,Europe/Berlin
+munich,Munich,DE,48.1351,11.5820,Europe/Berlin
+amsterdam,Amsterdam,NL,52.3676,4.9041,Europe/Amsterdam
+paris,Paris,FR,48.8566,2.3522,Europe/Paris
+zurich,Zurich,CH,47.3769,8.5417,Europe/Zurich
+vienna,Vienna,AT,48.2082,16.3738,Europe/Vienna
+milan,Milan,IT,45.4642,9.1900,Europe/Rome
+lisbon,Lisbon,PT,38.7223,-9.1393,Europe/Lisbon
+stockholm,Stockholm,SE,59.3293,18.0686,Europe/Stockholm
+newyork,New York,US,40.7128,-74.0060,America/New_York
+edison,Edison,US,40.5187,-74.4121,America/New_York
+washington,Washington DC,US,38.9072,-77.0369,America/New_York
+atlanta,Atlanta,US,33.7490,-84.3880,America/New_York
+chicago,Chicago,US,41.8781,-87.6298,America/Chicago
+houston,Houston,US,29.7604,-95.3698,America/Chicago
+dallas,Dallas,US,32.7767,-96.7970,America/Chicago
+sanfrancisco,San Francisco,US,37.7749,-122.4194,America/Los_Angeles
+losangeles,Los Angeles,US,34.0522,-118.2437,America/Los_Angeles
+seattle,Seattle,US,47.6062,-122.3321,America/Los_Angeles
+toronto,Toronto,CA,43.6532,-79.3832,America/Toronto
+vancouver,Vancouver,CA,49.2827,-123.1207,America/Vancouver
+calgary,Calgary,CA,51.0447,-114.0719,America/Edmonton
+portofspain,Port of Spain,TT,10.6549,-61.5019,America/Port_of_Spain
+georgetown,Georgetown,GY,6.8013,-58.1551,America/Guyana
+paramaribo,Paramaribo,SR,5.8520,-55.2038,America/Paramaribo

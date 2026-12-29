@@ -1,0 +1,19 @@
+{
+  "id": "guru_purnima",
+  "also_known_as": [
+    "Vyasa Purnima"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Guru Purnima",
+    "summary": "A full moon for our teachers.",
+    "story": "The full moon of Ashadha honours teachers. It is also called Vyasa Purnima, after the sage Vyasa, who is said to have arranged the Vedas and composed the Mahabharata, and whose birth is remembered today. Guru is often explained as the one who leads from darkness to light. Buddhists and Jains also honour their teachers on this day.",
+    "customs": "Students thank their teachers, with a visit, flowers or simply a message."
+  },
+  "hi": {
+    "name": "गुरु पूर्णिमा",
+    "summary": "गुरुओं के नाम एक पूर्णिमा।",
+    "story": "आषाढ़ की पूर्णिमा गुरुओं को समर्पित है। इसे व्यास पूर्णिमा भी कहते हैं, क्योंकि इसी दिन महर्षि व्यास का जन्म माना जाता है। परंपरा के अनुसार उन्होंने वेदों का विभाजन किया और महाभारत की रचना की। गुरु का अर्थ अक्सर बताया जाता है: वह जो अंधकार से प्रकाश की ओर ले जाए। बौद्ध और जैन भी इस दिन अपने गुरुओं का सम्मान करते हैं।",
+    "customs": "शिष्य अपने गुरुओं का आभार मानते हैं, उनसे मिलकर, फूल देकर या बस एक संदेश भेजकर।"
+  }
+}

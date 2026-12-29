@@ -1,0 +1,466 @@
+{
+ "year": 2028,
+ "reference_city": "delhi",
+ "fixed_everywhere": [
+  "onam",
+  "rath_yatra"
+ ],
+ "festivals": {
+  "makar_sankranti": {
+   "date": "2028-01-15",
+   "cities": {
+    "newyork": "2028-01-14",
+    "edison": "2028-01-14",
+    "washington": "2028-01-14",
+    "atlanta": "2028-01-14",
+    "chicago": "2028-01-14",
+    "houston": "2028-01-14",
+    "dallas": "2028-01-14",
+    "sanfrancisco": "2028-01-14",
+    "losangeles": "2028-01-14",
+    "seattle": "2028-01-14",
+    "toronto": "2028-01-14",
+    "vancouver": "2028-01-14",
+    "calgary": "2028-01-14",
+    "portofspain": "2028-01-14",
+    "georgetown": "2028-01-14"
+   }
+  },
+  "vasant_panchami": {
+   "date": "2028-01-31",
+   "cities": {
+    "singapore": "2028-02-01",
+    "kualalumpur": "2028-02-01",
+    "denpasar": "2028-02-01",
+    "bangkok": "2028-02-01",
+    "hongkong": "2028-02-01",
+    "tokyo": "2028-02-01",
+    "sydney": "2028-02-01",
+    "melbourne": "2028-02-01",
+    "brisbane": "2028-02-01",
+    "perth": "2028-02-01",
+    "auckland": "2028-02-01",
+    "suva": "2028-02-01"
+   }
+  },
+  "maha_shivaratri": {
+   "date": "2028-02-23",
+   "cities": {
+    "atlanta": "2028-02-22",
+    "chicago": "2028-02-22",
+    "houston": "2028-02-22",
+    "dallas": "2028-02-22",
+    "sanfrancisco": "2028-02-22",
+    "losangeles": "2028-02-22",
+    "seattle": "2028-02-22",
+    "vancouver": "2028-02-22",
+    "calgary": "2028-02-22"
+   }
+  },
+  "holika_dahan": {
+   "date": "2028-03-10",
+   "cities": {
+    "sanfrancisco": "2028-03-09",
+    "losangeles": "2028-03-09",
+    "seattle": "2028-03-09",
+    "vancouver": "2028-03-09",
+    "calgary": "2028-03-09"
+   }
+  },
+  "holi": {
+   "date": "2028-03-11",
+   "cities": {
+    "sanfrancisco": "2028-03-10",
+    "losangeles": "2028-03-10",
+    "seattle": "2028-03-10",
+    "vancouver": "2028-03-10",
+    "calgary": "2028-03-10"
+   }
+  },
+  "ugadi": {
+   "date": "2028-03-27",
+   "cities": {
+    "london": "2028-03-26",
+    "leicester": "2028-03-26",
+    "birmingham": "2028-03-26",
+    "dublin": "2028-03-26",
+    "frankfurt": "2028-03-26",
+    "berlin": "2028-03-26",
+    "munich": "2028-03-26",
+    "amsterdam": "2028-03-26",
+    "paris": "2028-03-26",
+    "zurich": "2028-03-26",
+    "vienna": "2028-03-26",
+    "milan": "2028-03-26",
+    "lisbon": "2028-03-26",
+    "newyork": "2028-03-26",
+    "edison": "2028-03-26",
+    "washington": "2028-03-26",
+    "atlanta": "2028-03-26",
+    "chicago": "2028-03-26",
+    "houston": "2028-03-26",
+    "dallas": "2028-03-26",
+    "sanfrancisco": "2028-03-26",
+    "losangeles": "2028-03-26",
+    "seattle": "2028-03-26",
+    "toronto": "2028-03-26",
+    "vancouver": "2028-03-26",
+    "calgary": "2028-03-26",
+    "portofspain": "2028-03-26",
+    "georgetown": "2028-03-26",
+    "paramaribo": "2028-03-26"
+   }
+  },
+  "ram_navami": {
+   "date": "2028-04-03",
+   "cities": {
+    "singapore": "2028-04-04",
+    "kualalumpur": "2028-04-04",
+    "denpasar": "2028-04-04",
+    "bangkok": "2028-04-04",
+    "hongkong": "2028-04-04",
+    "tokyo": "2028-04-04",
+    "sydney": "2028-04-04",
+    "melbourne": "2028-04-04",
+    "brisbane": "2028-04-04",
+    "perth": "2028-04-04",
+    "auckland": "2028-04-04",
+    "suva": "2028-04-04"
+   }
+  },
+  "hanuman_jayanti": {
+   "date": "2028-04-09",
+   "cities": {
+    "edison": "2028-04-08",
+    "washington": "2028-04-08",
+    "atlanta": "2028-04-08",
+    "chicago": "2028-04-08",
+    "houston": "2028-04-08",
+    "dallas": "2028-04-08",
+    "sanfrancisco": "2028-04-08",
+    "losangeles": "2028-04-08",
+    "seattle": "2028-04-08",
+    "toronto": "2028-04-08",
+    "vancouver": "2028-04-08",
+    "calgary": "2028-04-08"
+   }
+  },
+  "solar_new_year": {
+   "date": "2028-04-14",
+   "cities": {
+    "london": "2028-04-13",
+    "leicester": "2028-04-13",
+    "birmingham": "2028-04-13",
+    "dublin": "2028-04-13",
+    "frankfurt": "2028-04-13",
+    "berlin": "2028-04-13",
+    "munich": "2028-04-13",
+    "amsterdam": "2028-04-13",
+    "paris": "2028-04-13",
+    "zurich": "2028-04-13",
+    "vienna": "2028-04-13",
+    "milan": "2028-04-13",
+    "lisbon": "2028-04-13",
+    "stockholm": "2028-04-13",
+    "newyork": "2028-04-13",
+    "edison": "2028-04-13",
+    "washington": "2028-04-13",
+    "atlanta": "2028-04-13",
+    "chicago": "2028-04-13",
+    "houston": "2028-04-13",
+    "dallas": "2028-04-13",
+    "sanfrancisco": "2028-04-13",
+    "losangeles": "2028-04-13",
+    "seattle": "2028-04-13",
+    "toronto": "2028-04-13",
+    "vancouver": "2028-04-13",
+    "calgary": "2028-04-13",
+    "portofspain": "2028-04-13",
+    "georgetown": "2028-04-13",
+    "paramaribo": "2028-04-13"
+   }
+  },
+  "akshaya_tritiya": {
+   "date": "2028-04-27",
+   "cities": {}
+  },
+  "rath_yatra": {
+   "date": "2028-06-24",
+   "cities": {}
+  },
+  "guru_purnima": {
+   "date": "2028-07-06",
+   "cities": {}
+  },
+  "nag_panchami": {
+   "date": "2028-07-26",
+   "cities": {
+    "houston": "2028-07-25",
+    "dallas": "2028-07-25",
+    "sanfrancisco": "2028-07-25",
+    "losangeles": "2028-07-25",
+    "seattle": "2028-07-25",
+    "vancouver": "2028-07-25",
+    "calgary": "2028-07-25"
+   }
+  },
+  "raksha_bandhan": {
+   "date": "2028-08-05",
+   "cities": {
+    "durban": "2028-08-04",
+    "johannesburg": "2028-08-04",
+    "london": "2028-08-04",
+    "leicester": "2028-08-04",
+    "birmingham": "2028-08-04",
+    "dublin": "2028-08-04",
+    "frankfurt": "2028-08-04",
+    "berlin": "2028-08-04",
+    "munich": "2028-08-04",
+    "amsterdam": "2028-08-04",
+    "paris": "2028-08-04",
+    "zurich": "2028-08-04",
+    "vienna": "2028-08-04",
+    "milan": "2028-08-04",
+    "lisbon": "2028-08-04",
+    "newyork": "2028-08-04",
+    "edison": "2028-08-04",
+    "washington": "2028-08-04",
+    "atlanta": "2028-08-04",
+    "chicago": "2028-08-04",
+    "houston": "2028-08-04",
+    "dallas": "2028-08-04",
+    "sanfrancisco": "2028-08-04",
+    "losangeles": "2028-08-04",
+    "seattle": "2028-08-04",
+    "toronto": "2028-08-04",
+    "vancouver": "2028-08-04",
+    "calgary": "2028-08-04",
+    "portofspain": "2028-08-04",
+    "georgetown": "2028-08-04",
+    "paramaribo": "2028-08-04"
+   }
+  },
+  "janmashtami": {
+   "date": "2028-08-13",
+   "cities": {
+    "kathmandu": "2028-08-14",
+    "dhaka": "2028-08-14",
+    "singapore": "2028-08-14",
+    "kualalumpur": "2028-08-14",
+    "denpasar": "2028-08-14",
+    "bangkok": "2028-08-14",
+    "hongkong": "2028-08-14",
+    "tokyo": "2028-08-14",
+    "sydney": "2028-08-14",
+    "melbourne": "2028-08-14",
+    "brisbane": "2028-08-14",
+    "perth": "2028-08-14",
+    "auckland": "2028-08-14",
+    "london": "2028-08-12",
+    "leicester": "2028-08-12",
+    "birmingham": "2028-08-12",
+    "dublin": "2028-08-12",
+    "amsterdam": "2028-08-12",
+    "paris": "2028-08-12",
+    "lisbon": "2028-08-12",
+    "newyork": "2028-08-12",
+    "edison": "2028-08-12",
+    "washington": "2028-08-12",
+    "atlanta": "2028-08-12",
+    "chicago": "2028-08-12",
+    "houston": "2028-08-12",
+    "dallas": "2028-08-12",
+    "sanfrancisco": "2028-08-12",
+    "losangeles": "2028-08-12",
+    "seattle": "2028-08-12",
+    "toronto": "2028-08-12",
+    "vancouver": "2028-08-12",
+    "calgary": "2028-08-12",
+    "portofspain": "2028-08-12",
+    "georgetown": "2028-08-12",
+    "paramaribo": "2028-08-12"
+   }
+  },
+  "ganesh_chaturthi": {
+   "date": "2028-08-23",
+   "cities": {}
+  },
+  "onam": {
+   "date": "2028-09-01",
+   "cities": {}
+  },
+  "navratri": {
+   "date": "2028-09-19",
+   "cities": {}
+  },
+  "durga_ashtami": {
+   "date": "2028-09-26",
+   "cities": {
+    "dubai": "2028-09-25",
+    "abudhabi": "2028-09-25",
+    "doha": "2028-09-25",
+    "muscat": "2028-09-25",
+    "manama": "2028-09-25",
+    "kuwait": "2028-09-25",
+    "riyadh": "2028-09-25",
+    "portlouis": "2028-09-25",
+    "durban": "2028-09-25",
+    "johannesburg": "2028-09-25",
+    "nairobi": "2028-09-25",
+    "daressalaam": "2028-09-25",
+    "london": "2028-09-25",
+    "leicester": "2028-09-25",
+    "birmingham": "2028-09-25",
+    "dublin": "2028-09-25",
+    "frankfurt": "2028-09-25",
+    "berlin": "2028-09-25",
+    "munich": "2028-09-25",
+    "amsterdam": "2028-09-25",
+    "paris": "2028-09-25",
+    "zurich": "2028-09-25",
+    "vienna": "2028-09-25",
+    "milan": "2028-09-25",
+    "lisbon": "2028-09-25",
+    "stockholm": "2028-09-25",
+    "newyork": "2028-09-25",
+    "edison": "2028-09-25",
+    "washington": "2028-09-25",
+    "atlanta": "2028-09-25",
+    "chicago": "2028-09-25",
+    "houston": "2028-09-25",
+    "dallas": "2028-09-25",
+    "sanfrancisco": "2028-09-25",
+    "losangeles": "2028-09-25",
+    "seattle": "2028-09-25",
+    "toronto": "2028-09-25",
+    "vancouver": "2028-09-25",
+    "calgary": "2028-09-25",
+    "portofspain": "2028-09-25",
+    "georgetown": "2028-09-25",
+    "paramaribo": "2028-09-25"
+   }
+  },
+  "dussehra": {
+   "date": "2028-09-27",
+   "cities": {
+    "auckland": "2028-09-28",
+    "suva": "2028-09-28"
+   }
+  },
+  "karwa_chauth": {
+   "date": "2028-10-07",
+   "cities": {
+    "newyork": "2028-10-06",
+    "edison": "2028-10-06",
+    "washington": "2028-10-06",
+    "atlanta": "2028-10-06",
+    "chicago": "2028-10-06",
+    "houston": "2028-10-06",
+    "dallas": "2028-10-06",
+    "sanfrancisco": "2028-10-06",
+    "losangeles": "2028-10-06",
+    "seattle": "2028-10-06",
+    "toronto": "2028-10-06",
+    "vancouver": "2028-10-06",
+    "calgary": "2028-10-06",
+    "portofspain": "2028-10-06",
+    "georgetown": "2028-10-06",
+    "paramaribo": "2028-10-06"
+   }
+  },
+  "dhanteras": {
+   "date": "2028-10-15",
+   "cities": {
+    "denpasar": "2028-10-16",
+    "hongkong": "2028-10-16",
+    "tokyo": "2028-10-16",
+    "sydney": "2028-10-16",
+    "melbourne": "2028-10-16",
+    "brisbane": "2028-10-16",
+    "auckland": "2028-10-16",
+    "suva": "2028-10-16"
+   }
+  },
+  "diwali": {
+   "date": "2028-10-17",
+   "cities": {}
+  },
+  "govardhan_puja": {
+   "date": "2028-10-18",
+   "cities": {}
+  },
+  "bhai_dooj": {
+   "date": "2028-10-19",
+   "cities": {
+    "sanfrancisco": "2028-10-18",
+    "losangeles": "2028-10-18",
+    "seattle": "2028-10-18",
+    "vancouver": "2028-10-18"
+   }
+  },
+  "chhath": {
+   "date": "2028-10-23",
+   "cities": {
+    "durban": "2028-10-22",
+    "johannesburg": "2028-10-22",
+    "london": "2028-10-22",
+    "leicester": "2028-10-22",
+    "birmingham": "2028-10-22",
+    "dublin": "2028-10-22",
+    "frankfurt": "2028-10-22",
+    "berlin": "2028-10-22",
+    "munich": "2028-10-22",
+    "amsterdam": "2028-10-22",
+    "paris": "2028-10-22",
+    "zurich": "2028-10-22",
+    "vienna": "2028-10-22",
+    "milan": "2028-10-22",
+    "lisbon": "2028-10-22",
+    "newyork": "2028-10-22",
+    "edison": "2028-10-22",
+    "washington": "2028-10-22",
+    "atlanta": "2028-10-22",
+    "chicago": "2028-10-22",
+    "houston": "2028-10-22",
+    "dallas": "2028-10-22",
+    "sanfrancisco": "2028-10-22",
+    "losangeles": "2028-10-22",
+    "seattle": "2028-10-22",
+    "toronto": "2028-10-22",
+    "vancouver": "2028-10-22",
+    "calgary": "2028-10-22",
+    "portofspain": "2028-10-22",
+    "georgetown": "2028-10-22",
+    "paramaribo": "2028-10-22"
+   }
+  },
+  "kartik_purnima": {
+   "date": "2028-11-02",
+   "cities": {
+    "newyork": "2028-11-01",
+    "edison": "2028-11-01",
+    "washington": "2028-11-01",
+    "atlanta": "2028-11-01",
+    "chicago": "2028-11-01",
+    "houston": "2028-11-01",
+    "dallas": "2028-11-01",
+    "sanfrancisco": "2028-11-01",
+    "losangeles": "2028-11-01",
+    "seattle": "2028-11-01",
+    "toronto": "2028-11-01",
+    "vancouver": "2028-11-01",
+    "calgary": "2028-11-01",
+    "portofspain": "2028-11-01",
+    "georgetown": "2028-11-01",
+    "paramaribo": "2028-11-01"
+   }
+  },
+  "gita_jayanti": {
+   "date": "2028-11-27",
+   "cities": {
+    "auckland": "2028-11-28",
+    "suva": "2028-11-28"
+   }
+  }
+ }
+}

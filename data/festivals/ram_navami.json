@@ -1,0 +1,19 @@
+{
+  "id": "ram_navami",
+  "also_known_as": [
+    "Rama Navami"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Ram Navami",
+    "summary": "The birth of Rama, at midday.",
+    "story": "King Dasharatha of Ayodhya had no children and held a great sacrifice to ask for them. His wish was granted: Queen Kaushalya gave birth to Rama, whom Hindus honour as the seventh avatar of Vishnu. The Ramayana tells how he kept his word at any price, even when it meant fourteen years in the forest. His birth is celebrated on the ninth day of Chaitra, around noon.",
+    "customs": "Temples read from the Ramayana and rock a cradle at noon. Many people fast, and processions pass through the streets."
+  },
+  "hi": {
+    "name": "राम नवमी",
+    "summary": "राम का जन्म, दोपहर के समय।",
+    "story": "अयोध्या के राजा दशरथ की कोई संतान नहीं थी, इसलिए उन्होंने यज्ञ कराया। उनकी इच्छा पूरी हुई और रानी कौशल्या ने राम को जन्म दिया, जिन्हें विष्णु का सातवाँ अवतार माना जाता है। रामायण बताती है कि राम ने हर कीमत पर अपना वचन निभाया, चाहे इसके लिए चौदह साल वन में बिताने पड़े। उनका जन्म चैत्र शुक्ल नवमी को दोपहर के समय मनाया जाता है।",
+    "customs": "मंदिरों में रामायण का पाठ होता है और दोपहर में पालना झुलाया जाता है। बहुत से लोग व्रत रखते हैं और शोभायात्राएँ निकलती हैं।"
+  }
+}

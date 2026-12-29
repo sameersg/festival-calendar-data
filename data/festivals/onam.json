@@ -1,0 +1,19 @@
+{
+  "id": "onam",
+  "also_known_as": [
+    "Thiruvonam"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Onam",
+    "summary": "Kerala welcomes its old king home.",
+    "story": "Mahabali was a generous king under whom no one went hungry. Vishnu came to him as the small boy Vamana and asked for as much land as he could cover in three steps. With two steps he covered earth and heaven. For the third, Mahabali offered his own head. Vishnu was moved and allowed him to visit his people once a year. Onam is that visit.",
+    "customs": "Carpets of flowers are laid before the houses. The Onam Sadhya, a feast of many dishes, is served on a banana leaf, and long snake boats race."
+  },
+  "hi": {
+    "name": "ओणम",
+    "summary": "केरल अपने पुराने राजा का स्वागत करता है।",
+    "story": "महाबली दानवीर राजा थे और उनके राज्य में कोई भूखा नहीं रहता था। विष्णु छोटे बालक वामन के रूप में उनके पास आए और तीन पग भूमि माँगी। दो पग में उन्होंने धरती और आकाश नाप लिए। तीसरे पग के लिए महाबली ने अपना सिर आगे कर दिया। विष्णु प्रसन्न हुए और उन्हें साल में एक बार अपनी प्रजा से मिलने का वर दिया। ओणम उसी मिलन का पर्व है।",
+    "customs": "घरों के सामने फूलों की रंगोली बनती है। केले के पत्ते पर कई व्यंजनों वाला ओणम साध्या परोसा जाता है और नौका दौड़ होती है।"
+  }
+}

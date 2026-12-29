@@ -1,0 +1,20 @@
+{
+  "id": "diwali",
+  "also_known_as": [
+    "Deepavali",
+    "Lakshmi Puja"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Diwali",
+    "summary": "Lamps for the darkest night of the month.",
+    "story": "After fourteen years in exile and the victory over Ravana, Rama came home to Ayodhya with Sita and Lakshmana. It was a night without a Moon, so the people lit rows of lamps to show them the way. That is what Deepavali means: a row of lights. Lakshmi, goddess of prosperity, is welcomed the same evening. In parts of the south the festival recalls Krishna's victory over Narakasura and is kept a little earlier.",
+    "customs": "Homes are cleaned and decorated with rangoli. Families light diyas, pray to Lakshmi, share sweets and visit friends."
+  },
+  "hi": {
+    "name": "दिवाली",
+    "summary": "महीने की सबसे अँधेरी रात के लिए दीये।",
+    "story": "चौदह साल के वनवास और रावण पर विजय के बाद राम सीता और लक्ष्मण के साथ अयोध्या लौटे। वह अमावस्या की रात थी, इसलिए लोगों ने दीयों की पंक्तियाँ जलाकर उनका रास्ता रोशन किया। दीपावली का यही अर्थ है: दीपों की पंक्ति। इसी शाम समृद्धि की देवी लक्ष्मी का स्वागत होता है। दक्षिण के कुछ हिस्सों में यह पर्व नरकासुर पर कृष्ण की विजय की याद में थोड़ा पहले मनाया जाता है।",
+    "customs": "घर साफ़ करके रंगोली से सजाए जाते हैं। परिवार दीये जलाते हैं, लक्ष्मी पूजा करते हैं, मिठाइयाँ बाँटते हैं और मित्रों से मिलते हैं।"
+  }
+}

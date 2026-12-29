@@ -1,0 +1,20 @@
+{
+  "id": "kartik_purnima",
+  "also_known_as": [
+    "Dev Deepavali",
+    "Tripurari Purnima"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Kartik Purnima",
+    "summary": "The Diwali of the gods.",
+    "story": "Three demon brothers ruled three flying cities that could only be destroyed by a single arrow at the moment when they stood in one line. Shiva waited for that moment and destroyed all three. So he became Tripurari, the enemy of the three cities. The gods celebrated with lamps, and Varanasi still does: on Dev Deepavali countless diyas burn on the steps along the Ganges.",
+    "customs": "People bathe in rivers at dawn and set small lamps on the water in the evening."
+  },
+  "hi": {
+    "name": "कार्तिक पूर्णिमा",
+    "summary": "देवताओं की दिवाली।",
+    "story": "तीन असुर भाइयों के तीन उड़ते नगर थे, जिन्हें केवल तब एक बाण से नष्ट किया जा सकता था जब वे एक सीध में हों। शिव ने उसी क्षण की प्रतीक्षा की और तीनों को नष्ट कर दिया। इसलिए वे त्रिपुरारि कहलाए। देवताओं ने दीये जलाकर उत्सव मनाया। वाराणसी में आज भी देव दीपावली पर गंगा के घाटों पर असंख्य दीये जलते हैं।",
+    "customs": "लोग भोर में नदियों में स्नान करते हैं और शाम को जल में दीप प्रवाहित करते हैं।"
+  }
+}

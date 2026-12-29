@@ -1,0 +1,21 @@
+{
+  "id": "bhai_dooj",
+  "also_known_as": [
+    "Bhau Beej",
+    "Bhai Phonta",
+    "Yama Dwitiya"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Bhai Dooj",
+    "summary": "Even Yama takes a day off for his sister.",
+    "story": "Yama, the god of death, had not visited his sister Yamuna for a long time. When he finally came, she welcomed him with a tilak on his forehead and a good meal. He was so happy that he granted her a wish. She asked that he come every year, and that brothers who receive a tilak from their sisters on this day need not fear him.",
+    "customs": "Sisters put a tilak on their brothers' foreheads and cook for them. Brothers bring presents."
+  },
+  "hi": {
+    "name": "भाई दूज",
+    "summary": "बहन के लिए यमराज भी समय निकालते हैं।",
+    "story": "यमराज बहुत समय से अपनी बहन यमुना से मिलने नहीं गए थे। जब वे आए, तो यमुना ने तिलक लगाकर उनका स्वागत किया और भोजन कराया। प्रसन्न होकर यम ने वर माँगने को कहा। यमुना ने माँगा कि वे हर साल आएँ, और जिन भाइयों को इस दिन बहन तिलक लगाए, उन्हें यम का भय न हो।",
+    "customs": "बहनें भाइयों को तिलक लगाती हैं और उनके लिए भोजन बनाती हैं। भाई उपहार लाते हैं।"
+  }
+}

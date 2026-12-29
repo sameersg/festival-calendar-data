@@ -1,0 +1,19 @@
+{
+  "id": "karwa_chauth",
+  "also_known_as": [
+    "Karak Chaturthi"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Karwa Chauth",
+    "summary": "A fast that ends with the Moon.",
+    "story": "Queen Veervati kept her first Karwa Chauth at her parents' house and grew faint from hunger. Her brothers could not bear it and showed her a light in a tree as if it were the Moon. She ate too early, and news came that her husband had died. Through her devotion, and by keeping the fast again in full, she won him back. That is why everyone waits today for the real Moon.",
+    "customs": "Married women fast from sunrise until the Moon rises, look at it through a sieve and then take the first sip of water. Today some husbands fast too."
+  },
+  "hi": {
+    "name": "करवा चौथ",
+    "summary": "चाँद के साथ पूरा होने वाला व्रत।",
+    "story": "रानी वीरवती ने पहला करवा चौथ मायके में रखा और भूख से व्याकुल हो गई। भाइयों से देखा न गया और उन्होंने पेड़ के पीछे रोशनी दिखाकर कहा कि चाँद निकल आया है। वीरवती ने समय से पहले व्रत खोल दिया और पति की मृत्यु का समाचार मिला। अपनी श्रद्धा से और व्रत को फिर पूरा करके उसने पति का जीवन वापस पाया। इसीलिए सब असली चाँद की प्रतीक्षा करते हैं।",
+    "customs": "विवाहित स्त्रियाँ सूर्योदय से चंद्रोदय तक व्रत रखती हैं, छलनी से चाँद देखती हैं और फिर पानी पीती हैं। आजकल कुछ पति भी साथ में व्रत रखते हैं।"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "solar_new_year",
+  "also_known_as": [
+    "Baisakhi",
+    "Puthandu",
+    "Mesha Sankranti",
+    "Vishu",
+    "Pohela Boishakh"
+  ],
+  "reviewed": false,
+  "en": {
+    "name": "Solar New Year",
+    "summary": "One turn of the Sun, many new years.",
+    "story": "When the Sun enters Mesha, the sidereal sign of Aries, a new solar year begins. Many regions celebrate it, each under its own name: Puthandu in Tamil Nadu, Vishu in Kerala, Pohela Boishakh in Bengal, Bohag Bihu in Assam. In the north it is the harvest festival Baisakhi. The exact day differs by up to a day or so, because each region has its own rule for when the new year starts.",
+    "customs": "Tamil and Malayali families arrange fruit, flowers and gold so that they are the first sight of the year. Elsewhere there are fairs, dances and new account books."
+  },
+  "hi": {
+    "name": "सौर नववर्ष",
+    "summary": "सूर्य का एक फेरा, कई नववर्ष।",
+    "story": "जब सूर्य मेष राशि में प्रवेश करता है, तब नया सौर वर्ष शुरू होता है। कई क्षेत्र इसे अपने-अपने नाम से मनाते हैं: तमिलनाडु में पुथांडु, केरल में विषु, बंगाल में पोइला बैशाख और असम में बोहाग बिहू। उत्तर भारत में यह फ़सल का त्योहार बैसाखी है। दिन में लगभग एक दिन का अंतर हो सकता है, क्योंकि हर क्षेत्र का अपना नियम है।",
+    "customs": "तमिल और मलयाली परिवार फल, फूल और सोना सजाते हैं, ताकि साल की पहली नज़र उन्हीं पर पड़े। दूसरी जगहों पर मेले लगते हैं, नृत्य होते हैं और नए बही-खाते शुरू होते हैं।"
+  }
+}
